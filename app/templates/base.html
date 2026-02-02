@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flask Blog</title>
+    {{ bootstrap.load_css() }}
+</head>
+<body class="container mt-4">
+    <nav>
+        <a href="/">Home</a> |
+        <a href="/posts/create">New Post</a> |
+        <a href="/login">Login</a> |
+        <a href="/register">Register</a>
+    </nav>
+    <hr>
+    {% block content %}{% endblock %}
+</body>
+</html>
+
